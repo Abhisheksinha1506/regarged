@@ -1,5 +1,7 @@
 # Regarged Tribute
 
+![Concept art: A hapless errand knight juggles parcels between a tavern, a forge and the castle gate.](docs/concept-art.svg)
+
 A comedic medieval errand-runner game for the browser, built as a tribute to **"Regarged"** — a small GameMaker fan game tied to the webcomic *Chivalrous*. This project takes the little that survives of the original (its name, its fandom, its supporter-roll credits) and invents a complete, playable game in its spirit.
 
 > **Unofficial fan tribute.** Not affiliated with or endorsed by the creators of Regarged, the Chivalrous webcomic, or any rights holder. All code, writing, and art are original. See [Credits & Disclaimer](#credits--disclaimer).
