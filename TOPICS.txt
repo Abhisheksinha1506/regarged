@@ -2,7 +2,6 @@ comedy
 html5
 medieval
 point-and-click
-fan-game
 browser-game
 html5-canvas
 javascript

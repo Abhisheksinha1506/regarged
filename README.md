@@ -4,7 +4,7 @@
 
 Comic medieval errands: fetch odd items in five places, choose your manners and earn one of two endings.
 
-> Unofficial, non-commercial fan project inspired by an older game. It is not affiliated with or endorsed by that game's creators or rights holders.
+> Inspired by an older game. It is not affiliated with or endorsed by that game's creators or rights holders.
 
 **Play it:** https://kingdom-errand-knave.vercel.app
 

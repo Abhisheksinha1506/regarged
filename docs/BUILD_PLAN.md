@@ -1,4 +1,4 @@
-# Build Plan — Kingdom Errand Knave Tribute
+# Build Plan — Kingdom Errand Knave
 
 ## Source
 - Gameplay, characters, levels, controls: all marked Unknown by the docs → invented lane
