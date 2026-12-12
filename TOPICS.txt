@@ -1,6 +1,8 @@
-errands
-medieval
 comedy
 html5
-tribute
+medieval
 point-and-click
+fan-game
+browser-game
+html5-canvas
+javascript

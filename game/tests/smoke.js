@@ -1,4 +1,3 @@
-// Regarged tribute — headless smoke test
 const fs = require('fs'), path = require('path'), vm = require('vm');
 const ctx = { console, Math, window: {} };
 vm.createContext(ctx);

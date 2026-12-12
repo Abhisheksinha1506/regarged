@@ -1,4 +1,3 @@
-// Regarged tribute — simulation core (DOM-free)
 const REG_SIM = (() => {
   const D = (typeof window !== 'undefined' ? window : globalThis).REG_DATA;
 
@@ -137,7 +136,7 @@ const REG_SIM = (() => {
 
   function endingText(s) {
     if (s.ending === 'hero') return 'HERO: Knight of the Errands — the kingdom sings of your courtesy and coin purses open before you.';
-    if (s.ending === 'scoundrel') return 'SCOURANDREL: Disgraced Errand Runner — the quests are done, but the kingdom remembers your manners... or lack thereof.';
+    if (s.ending === 'scoundrel') return 'SCOUNDREL: Disgraced Errand Runner — the quests are done, but the kingdom remembers your manners... or lack thereof.';
     return null;
   }
 

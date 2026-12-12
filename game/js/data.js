@@ -1,4 +1,3 @@
-// Regarged tribute — data: locations, NPCs, quests, dialogue
 const REG_DATA = {
   LOCATIONS: [
     { id: 'tavern',   name: 'The Gilded Boar',   desc: 'A smoky tavern full of knights and rumors.', x: 60,  y: 60 },
@@ -24,7 +23,7 @@ const REG_DATA = {
     marta:  { name: 'Widow Marta',    loc: 'market', greet: 'Oh, a knight! How novel.' },
     borin:  { name: 'Borin the Smith',loc: 'forge',  greet: 'Mind the sparks, lad.' },
     sister: { name: 'Sister Anselm',  loc: 'forest', greet: 'The woods approve of you today.' },
-    king:   { name: 'King Theophilus',loc: 'castle', greet: 'You are... an errand-runner? How DREADFULLY efficient.' },
+    king:   { name: 'King Aldwin',loc: 'castle', greet: 'You are... an errand-runner? How DREADFULLY efficient.' },
     taverner:{ name: 'The Taverner',  loc: 'tavern', greet: 'Bread is two coppers. Or one favor.' },
     guard:  { name: 'Castle Guard',   loc: 'castle', greet: 'State your business!' },
     hermit: { name: 'Hermit Odo',     loc: 'forest', greet: 'I have seen your kind before. They always come back.' },

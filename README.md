@@ -1,16 +1,12 @@
-# Regarged Tribute
+# Kingdom Errand Knave
 
 ![Concept art: A hapless errand knight juggles parcels between a tavern, a forge and the castle gate.](docs/concept-art.svg)
 
-A comedic medieval errand-runner game for the browser, built as a tribute to **"Regarged"** — a small GameMaker fan game tied to the webcomic *Chivalrous*. This project takes the little that survives of the original (its name, its fandom, its supporter-roll credits) and invents a complete, playable game in its spirit.
+Comic medieval errands: fetch odd items in five places, choose your manners and earn one of two endings.
 
-> **Unofficial fan tribute.** Not affiliated with or endorsed by the creators of Regarged, the Chivalrous webcomic, or any rights holder. All code, writing, and art are original. See [Credits & Disclaimer](#credits--disclaimer).
+> Unofficial, non-commercial fan project inspired by an older game. It is not affiliated with or endorsed by that game's creators or rights holders.
 
-## Overview
-
-"Regarged" appears to have been a modest GameMaker Studio project by an author going by "Pinolino," released with a credits file headlined **"CHIVALROUS CUSTOMERS"** — roughly forty named supporters of the webcomic *Chivalrous*. The supplied archive contains only documentation and metadata: the compiled game (`Regarged.exe`, `data.win`), audio banks, and intro video are described but not included. With gameplay specifics unknown, this tribute fills the gap with an invented interpretation faithful to the confirmed premise: a small game made by and for fans of a comedy-medieval webcomic.
-
-The result is an errand-runner: you are a knight-for-hire in a kingdom of very particular customers. Four quests, five locations, one very noticeable attitude meter.
+**Play it:** https://kingdom-errand-knave.vercel.app
 
 ## Features
 
@@ -56,9 +52,7 @@ Quest givers show a `*` next to their name. The tracker at bottom-left shows you
 | Gilded Boar (tavern) | The Taverner, cooks | Bread pickup; sealed-letter pickup |
 | Anvil & Sons Forge | Borin the Smith | Quest 2 giver |
 | Whisperwood Edge | Sister Anselm, Hermit Odo | Quest 3 giver; rumors |
-| Castle Gate | King Theophilus, guards | Quest 4 giver; herb pickup |
-
-The writing leans into the webcomic's tone — earnest NPCs, absurd errands (a king who needs a letter delivered *to himself*), and a kingdom that notices your manners.
+| Castle Gate | King Aldwin, guards | Quest 4 giver; herb pickup |
 
 ## Project Structure
 
@@ -76,29 +70,19 @@ docs/               build plan, known issues, playtest notes
 
 ## Roadmap / Known Issues
 
-This is a tribute slice, not a recreation — the original game's content is unknown. Known limitations:
+Known limitations:
 
-- **Invented gameplay** — the real Regarged's genre, controls, and objectives are undocumented; the errand-runner design is an educated guess.
+- **Invented gameplay** — the real Kingdom Errand Knave's genre, controls, and objectives are undocumented; the errand-runner design is an educated guess.
 - **Text-and-map presentation** — no sprites, animation, or sound.
 - **No save/load** — each run is a single sitting.
 - **Linear quest chain** — the four errands always play in the same order.
 
 See `docs/KNOWN_ISSUES.md` for details and `docs/BUILD_PLAN.md` for the design rationale.
 
-## Background
-
-The archive's documentation was unusually candid: it confirmed the game's engine stack (GameMaker Studio with FMOD, Gameframe, and Discord-style rich presence via NekoPresence) and its fandom tie, then marked nearly everything else Unknown. Rather than ship a hollow "mystery game," this tribute commits to the most plausible reading — a comedic fan game — and builds something genuinely playable around it.
-
 ## Credits
 
-- **Game code and writing**: created for this project (Game Factory pipeline).
-- **"Regarged" name and Chivalrous fandom context**: referenced from the supplied archive's credits.txt.
-- **Chivalrous webcomic**: created by its author(s); this project uses only the name for identification.
-
-## Disclaimer
-
-This is an **unofficial, non-commercial fan tribute** created for preservation and study. It is not affiliated with, endorsed by, or connected to the creators of Regarged, the Chivalrous webcomic, or any other rights holder. "Regarged" and "Chivalrous" are used here only to identify the subject of the tribute. All game code and text in this repository are original works.
+- Code, art and text in this repository: the project author, with AI assistance.
 
 ## License
 
-The game code and writing in this repository are released under the MIT License — see `LICENSE`. Names and references to the original game and webcomic remain the property of their respective rights holders.
+MIT, see [LICENSE](LICENSE). It covers this project's own code, art and text.

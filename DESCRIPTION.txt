@@ -1,1 +1,1 @@
-A comedic medieval errand-runner tribute to "Regarged" — a GameMaker fan game tied to the Chivalrous webcomic. Fetch items across five kingdom locations, choose your manners, and earn one of two endings.
+Comic medieval errands: fetch odd items in five places, choose your manners and earn one of two endings.

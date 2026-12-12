@@ -1,4 +1,3 @@
-// Regarged tribute — game shell (browser only)
 (() => {
   const cv = document.getElementById('game');
   cv.width = Math.min(980, innerWidth - 20); cv.height = Math.min(720, innerHeight - 20);

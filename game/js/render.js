@@ -1,4 +1,3 @@
-// Regarged tribute — canvas renderer
 const REG_RENDER = (() => {
   const D = (typeof window !== 'undefined' ? window : globalThis).REG_DATA;
   const SIM = (typeof window !== 'undefined' ? window : globalThis).REG_SIM;
@@ -15,7 +14,7 @@ const REG_RENDER = (() => {
     ctx.strokeStyle = '#6b5a3e'; ctx.lineWidth = 2; ctx.strokeRect(8, 8, W - 16, H - 16);
 
     ctx.fillStyle = '#e8c86a'; ctx.font = 'bold 20px Georgia'; ctx.textAlign = 'left';
-    ctx.fillText('REGARGED — a Chivalrous errand tribute', 24, 36);
+    ctx.fillText('KINGDOM ERRAND KNAVE — a comic errand tale', 24, 36);
 
     // roads
     ctx.strokeStyle = '#54452f'; ctx.lineWidth = 9; ctx.lineCap = 'round';
